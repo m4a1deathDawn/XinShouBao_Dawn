@@ -1,0 +1,66 @@
+Mods: {
+	XinShouBao_Dawn: {
+		DisplayName: 自用新手包
+		Author: m4a1_death-Dawn
+
+		Items: {
+			XinShouBao: {
+				DisplayName: 新手包
+				Tooltip: 右键打开，获得初始物资
+			}
+		}
+
+		Configs: {
+			XinShouBaoConfig: {
+				StarterItems: {
+					Label: 新手包物品列表
+					Tooltip: 右键新手包时会给予列表里的所有物品，可自行增删改
+				}
+			}
+
+			StarterPackItem: {
+				Item: {
+					Label: 物品
+					Tooltip: 点击选择要给予的物品
+				}
+
+				Stack: {
+					Label: 数量
+					Tooltip: 每次给予的数量
+				}
+			}
+		}
+	}
+}
+
+Items: {
+	XinShouBao: {
+		// DisplayName: Xin Shou Bao
+		// Tooltip: ""
+	}
+}
+
+Configs: {
+	XinShouBaoConfig: {
+		// DisplayName: Xin Shou Bao Config
+
+		StarterItems: {
+			// Label: Starter Items
+			// Tooltip: ""
+		}
+	}
+
+	StarterPackItem: {
+		// Tooltip: ""
+
+		Item: {
+			// Label: Item
+			// Tooltip: ""
+		}
+
+		Stack: {
+			// Label: Stack
+			// Tooltip: ""
+		}
+	}
+}

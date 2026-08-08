@@ -1,0 +1,66 @@
+Mods: {
+	XinShouBao_Dawn: {
+		DisplayName: Starter Pack
+		Author: m4a1_death-Dawn
+
+		Items: {
+			XinShouBao: {
+				DisplayName: Starter Pack
+				Tooltip: Right click to open and get starting supplies
+			}
+		}
+
+		Configs: {
+			XinShouBaoConfig: {
+				StarterItems: {
+					Label: Starter Pack Items
+					Tooltip: All items in this list will be given when the pack is right-clicked. You can add, remove or edit entries freely.
+				}
+			}
+
+			StarterPackItem: {
+				Item: {
+					Label: Item
+					Tooltip: Click to pick the item to give
+				}
+
+				Stack: {
+					Label: Amount
+					Tooltip: How many to give each time
+				}
+			}
+		}
+	}
+}
+
+Items: {
+	XinShouBao: {
+		DisplayName: Xin Shou Bao
+		Tooltip: ""
+	}
+}
+
+Configs: {
+	XinShouBaoConfig: {
+		DisplayName: Xin Shou Bao Config
+
+		StarterItems: {
+			Label: Starter Items
+			Tooltip: ""
+		}
+	}
+
+	StarterPackItem: {
+		Tooltip: ""
+
+		Item: {
+			Label: Item
+			Tooltip: ""
+		}
+
+		Stack: {
+			Label: Stack
+			Tooltip: ""
+		}
+	}
+}
